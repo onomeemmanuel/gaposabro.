@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GAPOSA Bro Services & CGPA Calculator</title>
+<style>
+:root {
+  --primary:#0ea5e9;
+  --whatsapp:#25D366;
+  --accent:#facc15;
+  --bg:#120992;
+  --card-bg:#bed1ce;
+  --btn-color:#fff;
+  --btn-bg:#0ea5e9;
+  --btn-radius:8px;
+}
+body{margin:0;font-family:'Arial',sans-serif;background:var(--bg);}
+header{background:var(--primary);color:#b81111;padding:20px;text-align:center;font-size:1.6rem;font-weight:bold;}
+section{padding:20px;max-width:1200px;margin:auto;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;}
+.card{background:var(--card-bg);padding:18px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.08);}
+.card h2{margin-top:0;font-size:1.3rem;display:flex;align-items:center;gap:6px;}
+.card p.sub{font-size:0.95rem;color:#555;margin-bottom:12px;}
+.tbtn{margin:4px 2px;cursor:pointer;padding:10px 16px;font-weight:bold;border:none;border-radius:var(--btn-radius);background:var(--btn-bg);color:var(--btn-color);}
+.tbtn:hover{opacity:.85;}
+.phone-icon{width:22px;height:22px;vertical-align:middle;margin-left:4px;}
+.calc-container{display:flex;flex-wrap:wrap;gap:16px;margin-top:10px;}
+.calc-box{flex:1 1 480px;background:#fff;padding:14px;border-radius:10px;box-shadow:0 3px 8px rgba(0,0,0,.08);}
+.calc-box table{width:100%;border-collapse:collapse;margin-top:10px;}
+.calc-box th, .calc-box td{border:1px solid #ddd;padding:6px;text-align:center;}
+.calc-box input, .calc-box select{width:90%;padding:5px;border-radius:6px;border:1px solid #ccc;}
+.actions{margin-top:10px;display:flex;gap:6px;flex-wrap:wrap;}
+.summary{background:#fff;padding:14px;border-radius:10px;box-shadow:0 3px 8px rgba(0,0,0,.08);margin-top:16px;}
+.summary h3{margin-top:0;}
+.summary table{width:100%;border-collapse:collapse;}
+.summary td{border:1px solid #ddd;padding:6px;text-align:center;}
+footer{margin-top:32px;text-align:center;font-size:0.85rem;color:#555;padding:10px;}
+.quote{margin-top:12px;font-style:italic;color:#333;background:#fef3c7;padding:10px;border-radius:6px;}
+</style>
+</head>
+<body>
+
+<header>GAPOSA Bro — Helping Students Achieve Their Dream</header>
+
+<section class="grid">
+<!-- MATCH MAKING -->
+<div class="card">
+  <h2>💌 Match Making
+    <a href="https://wa.me/2349132904751" target="_blank"><img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" class="phone-icon" alt="WhatsApp"></a>
+  </h2>
+  <p class="sub">Find your perfect campus partner with our professional matchmaking service.</p>
+  <button class="tbtn" onclick="window.open('https://wa.me/2349132904751','_blank')">Get Started</button>
+</div>
+
+<!-- ACADEMIC SERVICES -->
+<div class="card">
+  <h2>📚 Academic Services
+    <a href="https://wa.me/2349132904751" target="_blank"><img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" class="phone-icon" alt="WhatsApp"></a>
+  </h2>
+  <p class="sub">Accessing a range of essential academic and administrative services with expert assistance.</p>
+  <button class="tbtn" onclick="window.open('https://wa.me/2349132904751','_blank')">School Fee & Payment</button>
+  <button class="tbtn" onclick="window.open('https://wa.me/2349132904751','_blank')">Course Registration</button>
+  <button class="tbtn" onclick="window.open('https://wa.me/2349132904751','_blank')">Documentation & Project</button>
+</div>
+
+<!-- ADVERTISEMENT & PROMOTION -->
+<div class="card">
+  <h2>📢 Advertisement & Promotion
+    <a href="https://wa.me/2349132904751" target="_blank"><img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" class="phone-icon" alt="WhatsApp"></a>
+  </h2>
+  <p class="sub">We give your brand/services visibility to attract and target audiences effectively.</p>
+  <button class="tbtn" onclick="window.open('https://wa.me/2349132904751','_blank')">Ad Placement</button>
+  <button class="tbtn" onclick="window.open('https://wa.me/2349132904751','_blank')">Targeted Reach</button>
+  <button class="tbtn" onclick="window.open('https://wa.me/2349132904751','_blank')">Fast Promotion</button>
+</div>
+
+<!-- CONSULTATION -->
+<div class="card">
+  <h2>❓ Consultation
+    <a href="https://wa.me/2349132904751" target="_blank"><img src="https://img.icons8.com/color/48/000000/whatsapp--v1.png" class="phone-icon" alt="WhatsApp"></a>
+  </h2>
+  <p class="sub">Not sure which service you need? Contact us and we’ll recommend the best one.</p>
+  <button class="tbtn" onclick="window.open('https://wa.me/2349132904751','_blank')">Click Consultation</button>
+</div>
+</section>
+
+<!-- CGPA CALCULATOR -->
+<section class="calc-container">
+
+  <!-- Box 2 -->
+</section>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gaposa CGPA Calculator (4.0 Scale)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #452f94;
+    }
+    h1 {
+      color: #004080;
+      text-align: center;
+    }
+    .quote {
+      background: #004080;
+      color: white;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      font-size: 16px;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-bottom: 20px;
+    }
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+    th, td {
+      padding: 8px;
+      text-align: center;
+    }
+    th {
+      background-color: #f4f4f4;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+    }
+    .form-section {
+      background: rgb(12, 25, 201);
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    .footer {
+      text-align: center;
+      font-size: 14px;
+      margin-top: 30px;
+      color: #555;
+    }
+    .footer a {
+      color: blue;
+      text-decoration: none;
+    }
+    button {
+      background: #004080;
+      color: white;
+      padding: 8px 15px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover {
+      background: #0066cc;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Gaposa CGPA Calculator (4.0 Scale)</h1>
+
+  <div class="quote">
+    "This calculator helps Gaposa students compute their GPA & CGPA accurately based on the 4.0 grading system. Ensure you enter correct scores and course units for the best results."
+  </div>
+
+  <div class="form-section">
+    <table id="coursesTable">
+      <tr>
+        <th>Course Code</th>
+        <th>Units</th>
+        <th>Score (%)</th>
+        <th>Grade</th>
+        <th>Point</th>
+      </tr>
+      <tr>
+        <td><input type="text" placeholder="e.g. MTH101"></td>
+        <td><input type="number" min="1" max="6"></td>
+        <td><input type="number" min="0" max="100"></td>
+        <td></td>
+        <td></td>
+      </tr>
+    </table>
+    <button onclick="addRow()">+ Add Course</button>
+    <button onclick="calculateCGPA()">Calculate CGPA</button>
+  </div>
+
+  <h2>Grading Scale (Gaposa - 4.0)</h2>
+  <table>
+    <tr><th>Grade</th><th>Score (%)</th><th>Point</th></tr>
+    <tr><td>A</td><td>70 - 100</td><td>4.0</td></tr>
+    <tr><td>B</td><td>60 - 69</td><td>3.0</td></tr>
+    <tr><td>C</td><td>50 - 59</td><td>2.0</td></tr>
+    <tr><td>D</td><td>45 - 49</td><td>1.0</td></tr>
+    <tr><td>F</td><td>0 - 44</td><td>0.0</td></tr>
+  </table>
+
+  <h2>CGPA Classification</h2>
+  <table>
+    <tr><th>CGPA</th><th>Class</th></tr>
+    <tr><td>3.50 - 4.00</td><td>First Class</td></tr>
+    <tr><td>3.00 - 3.49</td><td>Second Class Upper</td></tr>
+    <tr><td>2.50 - 2.99</td><td>Second Class Lower</td></tr>
+    <tr><td>2.00 - 2.49</td><td>Third Class</td></tr>
+    <tr><td>1.00 - 1.99</td><td>Pass</td></tr>
+    <tr><td>0.00 - 0.99</td><td>Fail</td></tr>
+  </table>
+
+  <h2>Results</h2>
+  <p><strong>Total Units:</strong> <span id="totalUnits">0</span></p>
+  <p><strong>Total Points:</strong> <span id="totalPoints">0.00</span></p>
+  <p><strong>CGPA:</strong> <span id="cgpa">0.00</span></p>
+  <p><strong>Classification:</strong> <span id="classification">—</span></p>
+
+  <div class="footer">
+    Developed with ❤ by Onome <br>
+    <a href="https://wa.me/2347032087886" target="_blank">Chat with Developer on WhatsApp</a>
+  </div>
+</div>
+
+<script>
+function addRow() {
+  let table = document.getElementById("coursesTable");
+  let row = table.insertRow();
+  for (let i = 0; i < 5; i++) {
+    let cell = row.insertCell(i);
+    if (i < 3) {
+      let input = document.createElement("input");
+      if (i === 1 || i === 2) input.type = "number";
+      cell.appendChild(input);
+    }
+  }
+}
+
+function getGradeAndPoint(score) {
+  if (score >= 70) return {grade: "A", point: 4.0};
+  if (score >= 60) return {grade: "B", point: 3.0};
+  if (score >= 50) return {grade: "C", point: 2.0};
+  if (score >= 45) return {grade: "D", point: 1.0};
+  return {grade: "F", point: 0.0};
+}
+
+function getClassification(cgpa) {
+  if (cgpa >= 3.50) return "First Class";
+  if (cgpa >= 3.00) return "Second Class Upper";
+  if (cgpa >= 2.50) return "Second Class Lower";
+  if (cgpa >= 2.00) return "Third Class";
+  if (cgpa >= 1.00) return "Pass";
+  return "Fail";
+}
+
+function calculateCGPA() {
+  let table = document.getElementById("coursesTable");
+  let rows = table.rows;
+  let totalUnits = 0;
+  let totalPoints = 0;
+
+  for (let i = 1; i < rows.length; i++) {
+    let units = parseFloat(rows[i].cells[1].children[0].value) || 0;
+    let score = parseFloat(rows[i].cells[2].children[0].value) || 0;
+    let result = getGradeAndPoint(score);
+
+    rows[i].cells[3].textContent = result.grade;
+    rows[i].cells[4].textContent = result.point.toFixed(1);
+
+    totalUnits += units;
+    totalPoints += units * result.point;
+  }
+
+  let cgpa = totalPoints / totalUnits || 0;
+  document.getElementById("totalUnits").textContent = totalUnits;
+  document.getElementById("totalPoints").textContent = totalPoints.toFixed(2);
+  document.getElementById("cgpa").textContent = cgpa.toFixed(2);
+  document.getElementById("classification").textContent = getClassification(cgpa);
+}
+</script>
+
+</body>
+</html>
